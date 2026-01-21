@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+}
+
+#main {
+    text-align: center;
+    /* padding: 50px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h1 {
+    font-size: 3em;
+    color: #ff4500;
+    margin-bottom: 10px;
+}
+
+nav h2 {
+    font-size: 1.5em;
+    color: #dbc51e;
+}
+
+nav{
+    background-color: #abf2f2;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+#searchbar {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 300px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+#searchButton {
+    padding: 10px 20px;
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+
+.instructions {
+    position: fixed;
+    left: 20px;
+    top: 150px;
+    width: 300px;
+    text-align: left;
+    /* background-color: rgba(255, 255, 255, 0.95); */
+    padding: 20px;
+    border-radius: 10px;
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+    z-index: 100;
+}
